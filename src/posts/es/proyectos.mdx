@@ -1,0 +1,110 @@
+---
+title: "Aletheia - Hackathon Mexa"
+slug: "hackathon_mexa_aletheia"
+lang: "es"
+date: "2024-02-05"
+excerpt: "Es una app creada en 2 días para el hackathon de MEXA. Crear música con tu corazón."
+category: "Proyectos"
+tags: ["hackathon", "app", "AI", "python"]
+coverImage: "https://github.com/nwsgroup/mexa/blob/main/AletheiaAppNew/assets/images/icon.png?raw=true"
+---
+
+import { Icon } from "astro-icon/components"
+
+
+<div class="space-y-10">
+  {/* Header y metadata */}
+  <div class="space-y-6">
+    <div class="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <span class="flex items-center gap-1.5">
+        <Icon name="heroicons:calendar" width="1em" height="1em" class="iconify" />
+        5 de febrero de 2024
+      </span>
+      <span class="flex items-center gap-1.5">
+        <Icon name="heroicons:folder" width="1em" height="1em" class="iconify" />
+        Proyectos
+      </span>
+    </div>
+
+    <div class="space-y-6 text-center">
+      <h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-slate-100">Aletheia</h1>
+      <div class="flex flex-wrap justify-center gap-2">
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">#hackathon</span>
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">#app</span>
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">#AI</span>
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">#python</span>
+      </div>
+    </div>
+
+    <div class="relative mx-auto max-w-lg">
+      <img
+        src="https://github.com/nwsgroup/mexa/blob/main/AletheiaAppNew/assets/images/icon.png?raw=true"
+        alt="Ícono de la app Aletheia"
+        class="mx-auto h-56 w-56 rounded-2xl object-contain"
+      />
+    </div>
+  </div>
+
+  {/* Overview section */}
+  <section class="space-y-6">
+    <div class="rounded-r-lg border-l-4 border-indigo-500 bg-indigo-50 p-6 dark:bg-indigo-950/40">
+      <h2 class="mb-3 text-2xl font-bold text-indigo-900 dark:text-indigo-200">Resumen</h2>
+      <p class="text-indigo-900/80 dark:text-indigo-200/80">
+        Aletheia es un regulador emocional que sincroniza el ritmo cardíaco con la música para reducir progresivamente la ansiedad, el enojo o el miedo, disminuyendo gradualmente los BPM (pulsos por minuto) de la música. En casos de tristeza, aumenta el ritmo cardíaco para devolver al usuario a un estado emocional base.
+      </p>
+    </div>
+
+    <p class="leading-relaxed text-slate-600 dark:text-slate-400">
+      La app también incluye un diario donde los usuarios pueden registrar sus pensamientos y sentimientos, y compartirlos con su terapeuta. El terapeuta recibe grabaciones de audio, transcripciones y los pensamientos irracionales detectados, lo que permite entender mejor el contexto y ajustar el tratamiento.
+    </p>
+  </section>
+
+  {/* Features section */}
+  <section class="space-y-6">
+    <h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Características</h2>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-indigo-100 dark:bg-indigo-950">
+          <Icon name="heroicons:microphone" width="1em" height="1em" class="iconify text-2xl text-indigo-600 dark:text-indigo-400" />
+        </div>
+        <h3 class="mb-2 text-lg font-semibold text-slate-900 dark:text-slate-100">Procesamiento de audio</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400">
+          Captura y procesa el audio de entrada para el análisis y clasificación de sentimientos, guardando esas grabaciones como notas en un diario.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-indigo-100 dark:bg-indigo-950">
+          <Icon name="heroicons:musical-note" width="1em" height="1em" class="iconify text-2xl text-indigo-600 dark:text-indigo-400" />
+        </div>
+        <h3 class="mb-2 text-lg font-semibold text-slate-900 dark:text-slate-100">Generación de música</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400">
+          Usa los latidos por minuto (BPM) del corazón para generar audio de notas de piano a partir de archivos MIDI, ayudando a regular los estados de ánimo alterados.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-indigo-100 dark:bg-indigo-950">
+          <Icon name="heroicons:book-open" width="1em" height="1em" class="iconify text-2xl text-indigo-600 dark:text-indigo-400" />
+        </div>
+        <h3 class="mb-2 text-lg font-semibold text-slate-900 dark:text-slate-100">Diario personal</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400">
+          Mantiene un diario personal de notas de voz clasificadas por sentimiento, con una descripción de las ideas irracionales detectadas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Footer con enlace al repositorio */}
+  <footer class="border-t border-slate-200 pt-8 dark:border-slate-800">
+    <div class="flex items-center justify-center">
+      <a
+        href="https://github.com/nwsgroup/mexa"
+        class="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white no-underline transition-colors duration-300 hover:bg-slate-700 dark:bg-indigo-600 dark:hover:bg-indigo-500"
+      >
+        <Icon name="tabler:brand-github" width="1em" height="1em" class="iconify text-base" />
+        Ver en GitHub
+      </a>
+    </div>
+  </footer>
+</div>
